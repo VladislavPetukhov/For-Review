@@ -1,0 +1,2056 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f0b0c553be8edd4682e9180fdd13e37, type: 3}
+  m_Name: I2Languages
+  m_EditorClassIdentifier: 
+  mSource:
+    UserAgreesToHaveItOnTheScene: 0
+    UserAgreesToHaveItInsideThePluginsFolder: 0
+    GoogleLiveSyncIsUptoDate: 1
+    mTerms:
+    - Term: Ok
+      TermType: 0
+      Description: 
+      Languages:
+      - Ok
+      - "\u0425\u043E\u0440\u043E\u0448\u043E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Start game
+      TermType: 0
+      Description: 
+      Languages:
+      - Start game
+      - "\u041D\u0430\u0447\u0430\u0442\u044C \u0438\u0433\u0440\u0443"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Continue
+      TermType: 0
+      Description: 
+      Languages:
+      - Continue
+      - "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Accept
+      TermType: 0
+      Description: 
+      Languages:
+      - Accept
+      - "\u041F\u0440\u0438\u043D\u044F\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Attack
+      TermType: 0
+      Description: 
+      Languages:
+      - Attack
+      - "\u0410\u0442\u0430\u043A\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Back
+      TermType: 0
+      Description: 
+      Languages:
+      - Back
+      - "\u041D\u0430\u0437\u0430\u0434"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Capacity
+      TermType: 0
+      Description: 
+      Languages:
+      - Capacity
+      - "\u0412\u043C\u0435\u0441\u0442\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0441\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Buy
+      TermType: 0
+      Description: 
+      Languages:
+      - Buy
+      - "\u041A\u0443\u043F\u0438\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Cancel
+      TermType: 0
+      Description: 
+      Languages:
+      - Cancel
+      - "\u041E\u0442\u043C\u0435\u043D\u0438\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Close
+      TermType: 0
+      Description: 
+      Languages:
+      - Close
+      - "\u0417\u0430\u043A\u0440\u044B\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Compendium
+      TermType: 0
+      Description: 
+      Languages:
+      - Compendium
+      - "\u0421\u043F\u0440\u0430\u0432\u043E\u0447\u043D\u0438\u043A"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Confirm
+      TermType: 0
+      Description: 
+      Languages:
+      - Confirm
+      - "\u041F\u043E\u0434\u0442\u0432\u0435\u0440\u0434\u0438\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Crowns
+      TermType: 0
+      Description: 
+      Languages:
+      - Crowns
+      - "\u041A\u043E\u0440\u043E\u043D\u044B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Defeat
+      TermType: 0
+      Description: 
+      Languages:
+      - Defeat
+      - "\u041F\u043E\u0440\u0430\u0436\u0435\u043D\u0438\u0435"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Draw
+      TermType: 0
+      Description: 
+      Languages:
+      - Draw
+      - "\u041D\u0438\u0447\u044C\u044F"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Easy
+      TermType: 0
+      Description: 
+      Languages:
+      - Easy
+      - "\u041B\u0435\u0433\u043A\u0438\u0439"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Equip
+      TermType: 0
+      Description: 
+      Languages:
+      - Equip
+      - "\u041D\u0430\u0434\u0435\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Inventory
+      TermType: 0
+      Description: 
+      Languages:
+      - Inventory
+      - "\u0418\u043D\u0432\u0435\u043D\u0442\u0430\u0440\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Items
+      TermType: 0
+      Description: 
+      Languages:
+      - Items
+      - "\u041F\u0440\u0435\u0434\u043C\u0435\u0442\u044B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Level
+      TermType: 0
+      Description: 
+      Languages:
+      - Level
+      - "\u0423\u0440\u043E\u0432\u0435\u043D\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Loading
+      TermType: 0
+      Description: 
+      Languages:
+      - Loading
+      - "\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: MainMenu
+      TermType: 0
+      Description: 
+      Languages:
+      - Main menu
+      - "\u0413\u043B\u0430\u0432\u043D\u043E\u0435 \u043C\u0435\u043D\u044E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Medium
+      TermType: 0
+      Description: 
+      Languages:
+      - Medium
+      - "\u0421\u0440\u0435\u0434\u043D\u0438\u0439"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Movement
+      TermType: 0
+      Description: 
+      Languages:
+      - Movement
+      - "\u041F\u0435\u0440\u0435\u0434\u0432\u0438\u0436\u0435\u043D\u0438\u0435"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Moves
+      TermType: 0
+      Description: 
+      Languages:
+      - Moves
+      - "\u0425\u043E\u0434\u044B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Play
+      TermType: 0
+      Description: 
+      Languages:
+      - Play
+      - "\u0418\u0433\u0440\u0430\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Quit
+      TermType: 0
+      Description: 
+      Languages:
+      - Quit
+      - "\u0412\u044B\u0439\u0442\u0438"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Ready
+      TermType: 0
+      Description: 
+      Languages:
+      - Ready
+      - "\u0413\u043E\u0442\u043E\u0432\u043E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Send
+      TermType: 0
+      Description: 
+      Languages:
+      - Send
+      - "\u041E\u0442\u043F\u0440\u0430\u0432\u0438\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Squad
+      TermType: 0
+      Description: 
+      Languages:
+      - Squad
+      - "\u041E\u0442\u0440\u044F\u0434"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Start
+      TermType: 0
+      Description: 
+      Languages:
+      - Start
+      - "\u041D\u0430\u0447\u0430\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Upgrade
+      TermType: 0
+      Description: 
+      Languages:
+      - Upgrade
+      - "\u0423\u043B\u0443\u0447\u0448\u0438\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Use
+      TermType: 0
+      Description: 
+      Languages:
+      - Use
+      - "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Victory
+      TermType: 0
+      Description: 
+      Languages:
+      - Victory
+      - "\u041F\u043E\u0431\u0435\u0434\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Multiplayer
+      TermType: 0
+      Description: 
+      Languages:
+      - Multiplayer
+      - "\u041C\u0443\u043B\u044C\u0442\u0438\u043F\u043B\u0435\u0435\u0440"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: SinglePlayer
+      TermType: 0
+      Description: 
+      Languages:
+      - Single player
+      - "\u041E\u0434\u0438\u043D\u043E\u0447\u043D\u0430\u044F \u0438\u0433\u0440\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: FindMatch
+      TermType: 0
+      Description: 
+      Languages:
+      - Find match
+      - "\u041D\u0430\u0439\u0442\u0438 \u0438\u0433\u0440\u0443"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: StartGame
+      TermType: 0
+      Description: 
+      Languages:
+      - Start game
+      - "\u041D\u0430\u0447\u0430\u0442\u044C \u0438\u0433\u0440\u0443"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Yes
+      TermType: 0
+      Description: 
+      Languages:
+      - Yes
+      - "\u0414\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: No
+      TermType: 0
+      Description: 
+      Languages:
+      - No
+      - "\u041D\u0435\u0442"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Settings
+      TermType: 0
+      Description: 
+      Languages:
+      - Settings
+      - "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Language
+      TermType: 0
+      Description: 
+      Languages:
+      - Language
+      - "\u042F\u0437\u044B\u043A"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Credits
+      TermType: 0
+      Description: 
+      Languages:
+      - Credits
+      - "\u0410\u0432\u0442\u043E\u0440\u044B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Master
+      TermType: 0
+      Description: 
+      Languages:
+      - Master
+      - "\u041E\u0431\u0449\u0438\u0439"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Music
+      TermType: 0
+      Description: 
+      Languages:
+      - Music
+      - "\u041C\u0443\u0437\u044B\u043A\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Effects
+      TermType: 0
+      Description: 
+      Languages:
+      - Effects
+      - "\u042D\u0444\u0444\u0435\u043A\u0442\u044B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Ambience
+      TermType: 0
+      Description: 
+      Languages:
+      - Ambience
+      - "\u041E\u043A\u0440\u0443\u0436\u0435\u043D\u0438\u0435"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Sound
+      TermType: 0
+      Description: 
+      Languages:
+      - Sound
+      - "\u0417\u0432\u0443\u043A"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Sounds
+      TermType: 0
+      Description: 
+      Languages:
+      - Sounds
+      - "\u0417\u0432\u0443\u043A\u0438"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Game
+      TermType: 0
+      Description: 
+      Languages:
+      - Game
+      - "\u0418\u0433\u0440\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Icons
+      TermType: 0
+      Description: 
+      Languages:
+      - Icons
+      - "\u0418\u043A\u043E\u043D\u043A\u0438"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Russian
+      TermType: 0
+      Description: 
+      Languages:
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: English
+      TermType: 0
+      Description: 
+      Languages:
+      - English
+      - English
+      - English
+      - English
+      - English
+      - English
+      - English
+      - English
+      - English
+      - English
+      - English
+      - English
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Chinese
+      TermType: 0
+      Description: 
+      Languages:
+      - "\u4E2D\u6587"
+      - "\u4E2D\u6587"
+      - "\u4E2D\u6587"
+      - "\u4E2D\u6587"
+      - "\u4E2D\u6587"
+      - "\u4E2D\u6587"
+      - "\u4E2D\u6587"
+      - "\u4E2D\u6587"
+      - "\u4E2D\u6587"
+      - "\u4E2D\u6587"
+      - "\u4E2D\u6587"
+      - "\u4E2D\u6587"
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Japanese
+      TermType: 0
+      Description: 
+      Languages:
+      - "\u65E5\u672C\u8A9E"
+      - "\u65E5\u672C\u8A9E"
+      - "\u65E5\u672C\u8A9E"
+      - "\u65E5\u672C\u8A9E"
+      - "\u65E5\u672C\u8A9E"
+      - "\u65E5\u672C\u8A9E"
+      - "\u65E5\u672C\u8A9E"
+      - "\u65E5\u672C\u8A9E"
+      - "\u65E5\u672C\u8A9E"
+      - "\u65E5\u672C\u8A9E"
+      - "\u65E5\u672C\u8A9E"
+      - "\u65E5\u672C\u8A9E"
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Korean
+      TermType: 0
+      Description: 
+      Languages:
+      - "\uD55C\uAD6D\uC5B4"
+      - "\uD55C\uAD6D\uC5B4"
+      - "\uD55C\uAD6D\uC5B4"
+      - "\uD55C\uAD6D\uC5B4"
+      - "\uD55C\uAD6D\uC5B4"
+      - "\uD55C\uAD6D\uC5B4"
+      - "\uD55C\uAD6D\uC5B4"
+      - "\uD55C\uAD6D\uC5B4"
+      - "\uD55C\uAD6D\uC5B4"
+      - "\uD55C\uAD6D\uC5B4"
+      - "\uD55C\uAD6D\uC5B4"
+      - "\uD55C\uAD6D\uC5B4"
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Spanish
+      TermType: 0
+      Description: 
+      Languages:
+      - "Espa\xF1ol"
+      - "Espa\xF1ol"
+      - "Espa\xF1ol"
+      - "Espa\xF1ol"
+      - "Espa\xF1ol"
+      - "Espa\xF1ol"
+      - "Espa\xF1ol"
+      - "Espa\xF1ol"
+      - "Espa\xF1ol"
+      - "Espa\xF1ol"
+      - "Espa\xF1ol"
+      - "Espa\xF1ol"
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Portuguese
+      TermType: 0
+      Description: 
+      Languages:
+      - "Portugu\xEAs"
+      - "Portugu\xEAs"
+      - "Portugu\xEAs"
+      - "Portugu\xEAs"
+      - "Portugu\xEAs"
+      - "Portugu\xEAs"
+      - "Portugu\xEAs"
+      - "Portugu\xEAs"
+      - "Portugu\xEAs"
+      - "Portugu\xEAs"
+      - "Portugu\xEAs"
+      - "Portugu\xEAs"
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: German
+      TermType: 0
+      Description: 
+      Languages:
+      - Deutsch
+      - Deutsch
+      - Deutsch
+      - Deutsch
+      - Deutsch
+      - Deutsch
+      - Deutsch
+      - Deutsch
+      - Deutsch
+      - Deutsch
+      - Deutsch
+      - Deutsch
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: French
+      TermType: 0
+      Description: 
+      Languages:
+      - "Fran\xE7ais"
+      - "Fran\xE7ais"
+      - "Fran\xE7ais"
+      - "Fran\xE7ais"
+      - "Fran\xE7ais"
+      - "Fran\xE7ais"
+      - "Fran\xE7ais"
+      - "Fran\xE7ais"
+      - "Fran\xE7ais"
+      - "Fran\xE7ais"
+      - "Fran\xE7ais"
+      - "Fran\xE7ais"
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Turkish
+      TermType: 0
+      Description: 
+      Languages:
+      - "T\xFCrk\xE7e"
+      - "T\xFCrk\xE7e"
+      - "T\xFCrk\xE7e"
+      - "T\xFCrk\xE7e"
+      - "T\xFCrk\xE7e"
+      - "T\xFCrk\xE7e"
+      - "T\xFCrk\xE7e"
+      - "T\xFCrk\xE7e"
+      - "T\xFCrk\xE7e"
+      - "T\xFCrk\xE7e"
+      - "T\xFCrk\xE7e"
+      - "T\xFCrk\xE7e"
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Polish
+      TermType: 0
+      Description: 
+      Languages:
+      - Polski
+      - Polski
+      - Polski
+      - Polski
+      - Polski
+      - Polski
+      - Polski
+      - Polski
+      - Polski
+      - Polski
+      - Polski
+      - Polski
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Italian
+      TermType: 0
+      Description: 
+      Languages:
+      - Italiano
+      - Italiano
+      - Italiano
+      - Italiano
+      - Italiano
+      - Italiano
+      - Italiano
+      - Italiano
+      - Italiano
+      - Italiano
+      - Italiano
+      - Italiano
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Cards
+      TermType: 0
+      Description: 
+      Languages:
+      - Cards
+      - "\u041A\u0430\u0440\u0442\u044B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Round
+      TermType: 0
+      Description: 
+      Languages:
+      - Round
+      - "\u0420\u0430\u0443\u043D\u0434"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Lives
+      TermType: 0
+      Description: 
+      Languages:
+      - Lives
+      - "\u0416\u0438\u0437\u043D\u0438"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Fight
+      TermType: 0
+      Description: 
+      Languages:
+      - Fight
+      - "\u0411\u0438\u0442\u0432\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Cache
+      TermType: 0
+      Description: 
+      Languages:
+      - Cache
+      - "\u041A\u044D\u0448"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Flush
+      TermType: 0
+      Description: 
+      Languages:
+      - Flush
+      - "\u041E\u0447\u0438\u0441\u0442\u0438\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Sell
+      TermType: 0
+      Description: 
+      Languages:
+      - Sell
+      - "\u041F\u0440\u043E\u0434\u0430\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Selling
+      TermType: 0
+      Description: 
+      Languages:
+      - Selling
+      - "\u041F\u0440\u043E\u0434\u0430\u0436\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: ShopWindow.DeckSuggestions
+      TermType: 0
+      Description: 
+      Languages:
+      - Deck suggestions
+      - "\u041F\u0440\u0435\u0434\u043B\u043E\u0436\u0435\u043D\u0438\u044F:"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: ShopWindow.CardsAffected
+      TermType: 0
+      Description: 
+      Languages:
+      - Cards affected
+      - "\u041A\u0430\u0440\u0442 \u0437\u0430\u0442\u0440\u043E\u043D\u0443\u0442\u043E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: ShopWindow.PowerLoss
+      TermType: 0
+      Description: 
+      Languages:
+      - Power loss
+      - "\u041F\u043E\u0442\u0435\u0440\u044F \u0441\u0438\u043B\u044B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Flank
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to two adjacent cards (left and right)"
+      - "\xB1{0} \u043A \u0434\u0432\u0443\u043C \u0441\u043E\u0441\u0435\u0434\u043D\u0438\u043C
+        \u043A\u0430\u0440\u0442\u0430\u043C (\u0441\u043B\u0435\u0432\u0430 \u0438
+        \u0441\u043F\u0440\u0430\u0432\u0430)"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Spear
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to the card on the opposite side (1-4, 2-5, 3-6)"
+      - "\xB1{0} \u043A \u043A\u0430\u0440\u0442\u0435 \u043D\u0430 \u043F\u0440\u043E\u0442\u0438\u0432\u043E\u043F\u043E\u043B\u043E\u0436\u043D\u043E\u0439
+        \u0441\u0442\u043E\u0440\u043E\u043D\u0435 (1-4, 2-5, 3-6)"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Anchor
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to self when on edge positions (1 or 6)"
+      - "\xB1{0} \u043A \u0441\u0435\u0431\u0435, \u0435\u0441\u043B\u0438 \u043A\u0430\u0440\u0442\u0430
+        \u043D\u0430 \u043A\u0440\u0430\u0435\u0432\u043E\u0439 \u043F\u043E\u0437\u0438\u0446\u0438\u0438
+        (1 \u0438\u043B\u0438 6)"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Core
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to self when on center positions (3 or 4)"
+      - "\xB1{0} \u043A \u0441\u0435\u0431\u0435, \u0435\u0441\u043B\u0438 \u043A\u0430\u0440\u0442\u0430
+        \u0432 \u0446\u0435\u043D\u0442\u0440\u0430\u043B\u044C\u043D\u043E\u0439
+        \u043F\u043E\u0437\u0438\u0446\u0438\u0438 (3 \u0438\u043B\u0438 4)"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Rally
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to all your cards"
+      - "\xB1{0} \u043A\u043E \u0432\u0441\u0435\u043C \u0432\u0430\u0448\u0438\u043C
+        \u043A\u0430\u0440\u0442\u0430\u043C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Infiltrate
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to self for each enemy neighbor"
+      - "\xB1{0} \u043A \u0441\u0435\u0431\u0435 \u0437\u0430 \u043A\u0430\u0436\u0434\u043E\u0433\u043E
+        \u0441\u043E\u0441\u0435\u0434\u043D\u0435\u0433\u043E \u0432\u0440\u0430\u0433\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.MirrorBond
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to the mirror position card if it's yours"
+      - "\xB1{0} \u043A \u043A\u0430\u0440\u0442\u0435 \u0432 \u0437\u0435\u0440\u043A\u0430\u043B\u044C\u043D\u043E\u0439
+        \u043F\u043E\u0437\u0438\u0446\u0438\u0438, \u0435\u0441\u043B\u0438 \u043E\u043D\u0430
+        \u0432\u0430\u0448\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Purify
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to self and blocks {1} debuffs from neighbors"
+      - "\xB1{0} \u043A \u0441\u0435\u0431\u0435 \u0438 \u0431\u043B\u043E\u043A\u0438\u0440\u0443\u0435\u0442
+        {1} \u0434\u0435\u0431\u0430\u0444\u0444\u043E\u0432 \u043E\u0442 \u0441\u043E\u0441\u0435\u0434\u0435\u0439"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Chain
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to self for each card in a continuous chain"
+      - "\xB1{0} \u043A \u0441\u0435\u0431\u0435 \u0437\u0430 \u043A\u0430\u0436\u0434\u0443\u044E
+        \u043A\u0430\u0440\u0442\u0443 \u0432 \u043D\u0435\u043F\u0440\u0435\u0440\u044B\u0432\u043D\u043E\u0439
+        \u0446\u0435\u043F\u043E\u0447\u043A\u0435"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Siege
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to self and \xB1{0} to the nearest enemy card"
+      - "\xB1{0} \u043A \u0441\u0435\u0431\u0435 \u0438 \xB1{0} \u043A \u0431\u043B\u0438\u0436\u0430\u0439\u0448\u0435\u0439
+        \u0432\u0440\u0430\u0436\u0435\u0441\u043A\u043E\u0439 \u043A\u0430\u0440\u0442\u0435"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Leech
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to self for each debuff on neighboring cards"
+      - "\xB1{0} \u043A \u0441\u0435\u0431\u0435 \u0437\u0430 \u043A\u0430\u0436\u0434\u044B\u0439
+        \u0434\u0435\u0431\u0430\u0444\u0444 \u043D\u0430 \u0441\u043E\u0441\u0435\u0434\u043D\u0438\u0445
+        \u043A\u0430\u0440\u0442\u0430\u0445"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Echo
+      TermType: 0
+      Description: 
+      Languages:
+      - Copies the effect of the nearest ally card (x{0})
+      - "\u041A\u043E\u043F\u0438\u0440\u0443\u0435\u0442 \u044D\u0444\u0444\u0435\u043A\u0442
+        \u0431\u043B\u0438\u0436\u0430\u0439\u0448\u0435\u0439 \u0441\u043E\u044E\u0437\u043D\u043E\u0439
+        \u043A\u0430\u0440\u0442\u044B (x{0})"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Convert
+      TermType: 0
+      Description: 
+      Languages:
+      - Converts {0} neighbors (swaps ownership for calculations)
+      - "\u041A\u043E\u043D\u0432\u0435\u0440\u0442\u0438\u0440\u0443\u0435\u0442
+        {0} \u0441\u043E\u0441\u0435\u0434\u0435\u0439 (\u043C\u0435\u043D\u044F\u0435\u0442
+        \u043F\u0440\u0438\u043D\u0430\u0434\u043B\u0435\u0436\u043D\u043E\u0441\u0442\u044C
+        \u0434\u043B\u044F \u0440\u0430\u0441\u0447\u0451\u0442\u043E\u0432)"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Void
+      TermType: 0
+      Description: 
+      Languages:
+      - Cancels {0}% of effects from the mirror position card
+      - "\u041E\u0442\u043C\u0435\u043D\u044F\u0435\u0442 {0}% \u044D\u0444\u0444\u0435\u043A\u0442\u043E\u0432
+        \u043A\u0430\u0440\u0442\u044B \u0432 \u0437\u0435\u0440\u043A\u0430\u043B\u044C\u043D\u043E\u0439
+        \u043F\u043E\u0437\u0438\u0446\u0438\u0438"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Tide
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to all cards with lower base power"
+      - "\xB1{0} \u043A\u043E \u0432\u0441\u0435\u043C \u043A\u0430\u0440\u0442\u0430\u043C
+        \u0441 \u043C\u0435\u043D\u044C\u0448\u0435\u0439 \u0431\u0430\u0437\u043E\u0432\u043E\u0439
+        \u0441\u0438\u043B\u043E\u0439"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Parasite
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to self for each active buff in the six"
+      - "\xB1{0} \u043A \u0441\u0435\u0431\u0435 \u0437\u0430 \u043A\u0430\u0436\u0434\u044B\u0439
+        \u0430\u043A\u0442\u0438\u0432\u043D\u044B\u0439 \u0431\u0430\u0444\u0444
+        \u0441\u0440\u0435\u0434\u0438 \u0448\u0435\u0441\u0442\u0438 \u043A\u0430\u0440\u0442"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Tyrant
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to all cards"
+      - "\xB1{0} \u043A\u043E \u0432\u0441\u0435\u043C \u043A\u0430\u0440\u0442\u0430\u043C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Rebellion
+      TermType: 0
+      Description: 
+      Languages:
+      - Reduces all enemy effects by {0}%
+      - "\u0423\u043C\u0435\u043D\u044C\u0448\u0430\u0435\u0442 \u0432\u0441\u0435
+        \u044D\u0444\u0444\u0435\u043A\u0442\u044B \u0432\u0440\u0430\u0433\u043E\u0432
+        \u043D\u0430 {0}%"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Singularity
+      TermType: 0
+      Description: 
+      Languages:
+      - "\xB1{0} to self, x{1} if the only card of its rarity"
+      - "\xB1{0} \u043A \u0441\u0435\u0431\u0435, x{1}, \u0435\u0441\u043B\u0438
+        \u044D\u0442\u043E \u0435\u0434\u0438\u043D\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F
+        \u043A\u0430\u0440\u0442\u0430 \u0441\u0432\u043E\u0435\u0439 \u0440\u0435\u0434\u043A\u043E\u0441\u0442\u0438"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.Ouroboros
+      TermType: 0
+      Description: 
+      Languages:
+      - Moves {0} cards to top of deck or returns to opponent
+      - "\u041F\u0435\u0440\u0435\u043C\u0435\u0449\u0430\u0435\u0442 {0} \u043A\u0430\u0440\u0442
+        \u043D\u0430\u0432\u0435\u0440\u0445 \u043A\u043E\u043B\u043E\u0434\u044B
+        \u0438\u043B\u0438 \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442
+        \u0438\u0445 \u043F\u0440\u043E\u0442\u0438\u0432\u043D\u0438\u043A\u0443"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: EffectType.None
+      TermType: 0
+      Description: 
+      Languages:
+      - No effect
+      - "\u0411\u0435\u0437 \u044D\u0444\u0444\u0435\u043A\u0442\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Apply
+      TermType: 0
+      Description: 
+      Languages:
+      - Apply
+      - "\u041F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: TotalPower
+      TermType: 0
+      Description: 
+      Languages:
+      - Total power
+      - "\u041E\u0431\u0449\u0430\u044F \u0441\u0438\u043B\u0430"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Claim
+      TermType: 0
+      Description: 
+      Languages:
+      - Claim
+      - "\u041F\u043E\u043B\u0443\u0447\u0438\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Claimed
+      TermType: 0
+      Description: 
+      Languages:
+      - Claimed
+      - "\u041F\u043E\u043B\u0443\u0447\u0435\u043D\u043E"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: MergeCards
+      TermType: 0
+      Description: 
+      Languages:
+      - Merge cards
+      - "\u041E\u0431\u044A\u0435\u0434\u0438\u043D\u0438\u043D\u0438\u0442\u044C
+        \u043A\u0430\u0440\u0442\u044B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Remove
+      TermType: 0
+      Description: 
+      Languages:
+      - Remove
+      - "\u0423\u0434\u0430\u043B\u0438\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: All
+      TermType: 0
+      Description: 
+      Languages:
+      - All
+      - "\u0412\u0441\u0435"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Merge
+      TermType: 0
+      Description: 
+      Languages:
+      - Merge
+      - "\u041E\u0431\u044A\u0435\u0434\u0438\u043D\u0435\u043D\u0438\u0435"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Tokens
+      TermType: 0
+      Description: 
+      Languages:
+      - Tokens
+      - "\u0422\u043E\u043A\u0435\u043D\u044B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: LostRounds
+      TermType: 0
+      Description: 
+      Languages:
+      - LostRounds
+      - "\u041F\u0440\u043E\u0438\u0433\u0440\u0430\u043D\u043D\u044B\u0435 \u0440\u0430\u0443\u043D\u0434\u044B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: Add
+      TermType: 0
+      Description: 
+      Languages:
+      - Add
+      - "\u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: AddCard
+      TermType: 0
+      Description: 
+      Languages:
+      - Add card
+      - "\u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u043A\u0430\u0440\u0442\u0443"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    - Term: ClearSlots
+      TermType: 0
+      Description: 
+      Languages:
+      - Clear slots
+      - "\u0423\u0431\u0440\u0430\u0442\u044C \u043A\u0430\u0440\u0442\u044B"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      Flags: 000000000000000000000000
+      Languages_Touch: []
+    CaseInsensitiveTerms: 0
+    OnMissingTranslation: 1
+    mTerm_AppName: 
+    mLanguages:
+    - Name: English
+      Code: en
+      Flags: 0
+    - Name: Russian
+      Code: ru
+      Flags: 0
+    - Name: Chinese
+      Code: zh
+      Flags: 0
+    - Name: Japanese
+      Code: ja
+      Flags: 0
+    - Name: Korean
+      Code: ko
+      Flags: 0
+    - Name: Spanish
+      Code: es
+      Flags: 0
+    - Name: Portuguese
+      Code: pt
+      Flags: 0
+    - Name: German
+      Code: de
+      Flags: 0
+    - Name: French
+      Code: fr
+      Flags: 0
+    - Name: Turkish
+      Code: tr
+      Flags: 0
+    - Name: Polish
+      Code: pl
+      Flags: 0
+    - Name: Italian
+      Code: it
+      Flags: 0
+    IgnoreDeviceLanguage: 0
+    _AllowUnloadingLanguages: 0
+    Google_WebServiceURL: https://script.google.com/macros/s/AKfycbxbS_vQftbhdfv50jziOWy3abMsLECl_p4uPTKwwE1hfqhENN1MBEGfjhKFuRkb7nFigA/exec
+    Google_SpreadsheetKey: 1yK5bMglx4516uJSaXoxuhu1iGxH_x_w4YGQQfd5tXOc
+    Google_SpreadsheetName: I2Loc Topdeck Duel Localization
+    Google_LastUpdatedVersion: 1770840245071
+    Google_Password: qweR-123
+    GoogleUpdateFrequency: 3
+    GoogleInEditorCheckFrequency: 2
+    GoogleUpdateSynchronization: 1
+    GoogleUpdateDelay: 0
+    Assets: []
+    Spreadsheet_LocalFileName: 
+    Spreadsheet_LocalCSVSeparator: ','
+    Spreadsheet_LocalCSVEncoding: utf-8
+    Spreadsheet_SpecializationAsRows: 1
+    Spreadsheet_SortRows: 1
